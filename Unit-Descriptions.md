@@ -1,0 +1,1 @@
+Gone are the days of the Unit Description Line (UDL) and csv files.  They have been replaced with JSON strings for unit descriptions.  This allows for easy importing of new units and for a much more flexible and descriptive unit description.
